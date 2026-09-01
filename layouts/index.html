@@ -2,9 +2,9 @@
 {{- $headless := .Site.GetPage "/homepage" -}}
 <main>
   <div class="menubar">
-    <a href="https://bsky.app/profile/alexiscao.bsky.social">Bluesky</a>
-    <a href="https://github.com/alexiscao">Github</a>
-    <a href="https://scholar.google.com/citations?hl=en&user=Rqwy1YgAAAAJ">Google Scholar</a>
+    <a target="_blank" rel="noopener noreferrer" href="https://bsky.app/profile/alexiscao.bsky.social">Bluesky</a>
+    <a target="_blank" rel="noopener noreferrer" href="https://github.com/alexiscao">Github</a>
+    <a target="_blank" rel="noopener noreferrer" href="https://scholar.google.com/citations?hl=en&user=Rqwy1YgAAAAJ">Google Scholar</a>
   </div>
   <h1>Alexis Cao</h1>
   <div class="intro">
@@ -20,6 +20,10 @@
   <div class="section" id="talks">
     <h2>Talks</h2>
     {{ partial "talks.html" . }}
+  </div>
+  <div class="section" id="academic-service">
+    <h2>Academic Service</h2>
+    {{ partial "service.html" . }}
   </div>
   <div class="section" id="volunteer">
     <h2>Volunteer</h2>

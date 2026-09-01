@@ -2,7 +2,7 @@
 title: Alexis Cao
 ---
 
-I am an incoming PhD student in the [ARC](https://arc.isi.jhu.edu/) group at Johns Hopkins University, where I am advised by Professor [Matthew Green](https://matthewgreen.io). My research interests are in cryptography and anonymous communication networks.
+I am a first year PhD student at Johns Hopkins University, advised by Professor [Matthew Green](https://matthewgreen.io). My research interests are in cryptography and anonymous communication networks.
 
 I visited the [COSIC](https://www.esat.kuleuven.be/cosic/) group at KU Leuven from July to September 2025 where I worked on improving the security and privacy of mixnets under the supervision of Professor [Claudia Diaz](https://homes.esat.kuleuven.be/~cdiaz/). 
 

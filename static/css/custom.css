@@ -1,5 +1,10 @@
+:root {
+  color-scheme: only light;
+}
+
 body {
   background-color: #F5F5F5;
+  color: #333;
 }
 
 a {
@@ -77,6 +82,20 @@ main > h1 { font-weight: 700}
 }
 
 .volunteer > li + li { margin-top: 0.4rem; }
+
+.service {
+  list-style: none;
+  padding-left: 0;
+  margin-left: 0;
+}
+
+.service > li {
+  list-style: none;
+  padding-left: 0;
+  margin-left: 0;
+}
+
+.service > li + li { margin-top: 0.4rem; }
 
 .menubar {
   font-size: 0.90em;

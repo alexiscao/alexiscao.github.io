@@ -1,0 +1,5 @@
+<ul class="service">
+  {{- range .Site.Data.service -}}
+    <li><strong>{{ .conference }}</strong> {{ .role }}</li>
+  {{- end -}}
+</ul>
