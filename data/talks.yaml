@@ -1,3 +1,10 @@
+- name: "Membership-Private Registration-Based Encryption"
+  venues:
+    - name: DCAPS 2026
+      url: https://dcaps.info/2026-11-13.html
+    - name: DC Area Crypto Day 2026
+      url: https://dcareacryptoday.wordpress.com/2026/11/27/fall-2026-crypto-day/
+
 - name: "Beyond VPN and Tor: Protect Your Privacy With Decentralized Mixnets"
   venue: BSidesCharm 2025
   resources:

@@ -3,7 +3,18 @@
     <li style="list-style: none; padding-left: 0; margin-left: 0;">
       <strong>{{ .name }}</strong><br>
       <div>
-        {{- if .venue -}}
+        {{- if .venues -}}
+          <span class="talk-venue-name">
+            {{- range $i, $venue := .venues -}}
+              {{- if $i -}}, {{ end -}}
+              {{- with $venue.url -}}
+                <a target="_blank" rel="noopener noreferrer" href="{{ . }}">{{ $venue.name }}</a>
+              {{- else -}}
+                {{- $venue.name -}}
+              {{- end -}}
+            {{- end -}}
+          </span>
+        {{- else if .venue -}}
           <span class="talk-venue-name">{{- .venue -}}</span>
         {{- end -}}
         {{- if .resources -}}
